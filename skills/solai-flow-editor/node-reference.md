@@ -172,7 +172,7 @@ The editor preview's lower cap is intentional — the editor runtime is provisio
 
 In the Contextual AI Gateway, **the model is selected on the AI Route — and only there.** An AI Connection carries the provider type, credentials, and endpoint (no model); AI Generate and AI Tool nodes reference an AI Route and inherit its model. There is no model field on a Connection or on a node — don't set or look for one there.
 
-**A Connection must carry `aiProvider` to be usable by a Route — and the type schema will not tell you.** The `api-configuration` type definition does not declare `aiProvider` (or `aiProviderData`) among its properties, but the AI Route picker only offers Connections that have one. A Connection created from the schema alone persists cleanly — and never appears in the Route's Connection picker, with no error anywhere. When creating an AI Connection, always set `aiProvider` to the provider type. Verify current requirements via the `solai-knowledge` skill (`components-and-data/connections/types-of-connections/ai-connections`) or the [AI Connections docs](https://docs.contextual.io/documentation-and-resources/components-and-data/connections/types-of-connections/ai-connections).
+**A Connection must carry `aiProvider` to be usable by a Route — and the type schema will not tell you.** The `api-configuration` type definition does not declare `aiProvider` (or `aiProviderData`) among its properties, but the AI Route picker only offers Connections that have one. A Connection created from the schema alone persists cleanly — and never appears in the Route's Connection picker, with no error anywhere. When creating an AI Connection, always set `aiProvider` to the provider type. Verify current requirements via the `solai-knowledge` skill (search for **AI Connections** with `console_version: "legacy"` when the tool exposes that selector) or the [AI Connections docs](https://docs.contextual.io/legacy/components-and-data/connections/types-of-connections/ai-connections).
 
 When setting the model on a Route, the identifier matters and dates quickly:
 
@@ -182,7 +182,7 @@ When setting the model on a Route, the identifier matters and dates quickly:
 - **Scope to the Connection's provider type:** OpenAI, Anthropic, Azure OpenAI, Google AI, Vertex AI, or Vertex AI Anthropic — match the model lookup to the provider of the Connection the Route references.
 - **Verify before relying on it.** Model lineups move fast, so a name that looks valid may be out of date — after configuring the Route, exercise a flow path that uses it (e.g. an `inject` into an AI Generate / AI Tool node) and confirm a successful response in the debug output.
 
-This decision is often made when setting up a Connection and its Route on their own, separate from any flow — the same rule is carried as a hard rule in the `solai-cli` skill so it applies there too. See the [AI Routes docs](https://docs.contextual.io/documentation-and-resources/components-and-data/ai-routes) or the `solai-knowledge` skill for how Routes bind Connections to AI Generate / Tool nodes.
+This decision is often made when setting up a Connection and its Route on their own, separate from any flow — the same rule is carried as a hard rule in the `solai-cli` skill so it applies there too. See the [AI Routes docs](https://docs.contextual.io/legacy/components-and-data/ai-routes) or the `solai-knowledge` skill for how Routes bind Connections to AI Generate / Tool nodes.
 
 ---
 

@@ -4,6 +4,13 @@ All notable changes to the Solution AI Connect plugin are documented in this fil
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.9] — 2026-12-04
+
+### Fixed
+
+- Preserve the Product Docs console edition through Knowledge MCP lookups. Use Current by default and select Legacy for guidance on the legacy console.
+- Point Object Type and AI Connection references to their published pages for the relevant console edition.
+
 ## [0.7.8] — 2026-11-04
 
 ### Fixed
