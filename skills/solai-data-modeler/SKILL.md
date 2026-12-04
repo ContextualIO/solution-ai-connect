@@ -100,18 +100,18 @@ Do not mark these as required.
 
 ## Documentation references
 
-Use the `solai-knowledge` skill to verify platform behaviour before proposing anything uncertain. Prefer these specific doc paths:
+Use the `solai-knowledge` skill to verify platform behaviour before proposing anything uncertain. For Current Product Docs, look up these pages and use the path returned by Knowledge MCP. For the legacy console, select Legacy and discover its paths with search:
 
 | Topic | Doc path |
 |-------|----------|
-| Schema structure and JSON Schema features | `components-and-data/object-types/object-type-details/data-schema/README.md` |
-| UUID generation formats and options | `components-and-data/object-types/object-type-details/data-schema/generated-properties/uuids.md` |
-| Auto-generated date/time fields | `components-and-data/object-types/object-type-details/data-schema/generated-properties/dates-and-times.md` |
-| primaryKey immutability rules | `components-and-data/object-types/object-type-details/data-schema/id-and-primarykey-permanence.md` |
-| Secret fields | `components-and-data/object-types/object-type-details/data-schema/secret.md` |
-| Validation patterns (enums, booleans, etc.) | `components-and-data/object-types/object-type-details/data-schema/frequently-used-validation.md` |
-| Object type definition and relations | `components-and-data/object-types/object-type-details/definition.md` |
-| Worked schema examples | `components-and-data/object-types/examples.md` |
+| Schema structure and JSON Schema features | `docs/current/build/object-types/object-type-details/data-schema/README.md` |
+| UUID generation formats and options | `docs/current/build/object-types/object-type-details/data-schema/generated-properties/uuids.md` |
+| Auto-generated date/time fields | `docs/current/build/object-types/object-type-details/data-schema/generated-properties/dates-and-times.md` |
+| primaryKey immutability rules | `docs/current/build/object-types/creating-an-object-type.md` |
+| Secret fields | `docs/current/build/object-types/object-type-details/data-schema/secret.md` |
+| Validation patterns (enums, booleans, etc.) | `docs/current/build/object-types/object-type-details/data-schema/frequently-used-validation.md` |
+| Object type definition and relations | `docs/current/build/object-types/object-type-details/definition.md` |
+| Worked schema examples | `docs/current/build/object-types/examples.md` |
 
 ## Workflow
 

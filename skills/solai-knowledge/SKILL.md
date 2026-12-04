@@ -44,6 +44,10 @@ Use tools from the `solai-knowledge-mcp` server:
 - `read_page`
 - `list_versions`
 
+## Product Docs edition
+
+When the tool schema offers `console_version`, omit it for Current or set it to `"legacy"` for the legacy console. Run separate searches if the user asks for both editions. Use the returned source, path or chunk ID, Git `version`, and `console_version` in follow-up calls. Keep the edition and canonical citation URL with the result. An empty Current search calls for another focused query in Current.
+
 ## Workflow
 
 1. Run `search` with a focused query.
